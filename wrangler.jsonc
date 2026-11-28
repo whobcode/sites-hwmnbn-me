@@ -1,0 +1,12 @@
+// Static site inventory for hwmnbn.me. Assets-only Worker: no script, Cloudflare serves the files directly.
+// Rebuild pages with `python3 _src/build.py`, then `npx wrangler deploy`.
+{
+  "$schema": "../marlo/node_modules/wrangler/config-schema.json",
+  "name": "hwmnbn-sites",
+  "compatibility_date": "2026-10-20",
+  "assets": {
+    // The pages live at the top of this folder; .assetsignore keeps _src and config out of the upload.
+    "directory": "."
+  },
+  "routes": [{ "pattern": "sites.hwmnbn.me", "custom_domain": true }]
+}

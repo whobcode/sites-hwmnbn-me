@@ -1,0 +1,1251 @@
+{
+ "checked": "2026-10-30",
+ "hosts": {
+  "2dos.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://2dos.hwmnbn.me/DRWV38E-lVRXgtL0UzeAw",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-11-30",
+   "cert_last": "2026-09-22"
+  },
+  "adult.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-06-24",
+   "cert_last": "2026-09-27"
+  },
+  "agent-bucket.hwmnbn.me": {
+   "status": "storage",
+   "detail": "R2 bucket, no public object at /",
+   "code": "404",
+   "final_url": "https://agent-bucket.hwmnbn.me/",
+   "title": "Not Found",
+   "proxied": true,
+   "cert_first": "2025-10-03",
+   "cert_last": "2026-09-23"
+  },
+  "agents.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://agents.hwmnbn.me/",
+   "title": "Agent Manager",
+   "proxied": true,
+   "cert_first": "2025-09-11",
+   "cert_last": "2026-08-31"
+  },
+  "ai.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-07-25",
+   "cert_last": "2025-11-20"
+  },
+  "aibj.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://aibj.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-05",
+   "cert_last": "2026-09-27"
+  },
+  "aiot.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://aiot.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-06",
+   "cert_last": "2026-09-27"
+  },
+  "algo.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://algo.hwmnbn.me/",
+   "title": "APV - Pathfinding Algorithm Visualizer",
+   "proxied": true,
+   "cert_first": "2026-01-09",
+   "cert_last": "2026-09-02"
+  },
+  "amari.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://amari.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-31",
+   "cert_last": "2026-09-27"
+  },
+  "api.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://api.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-27",
+   "cert_last": "2026-09-27"
+  },
+  "arkham.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://arkham.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-06",
+   "cert_last": "2026-09-26"
+  },
+  "beetlejuice.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/beetlejuice.hwmnbn.me?kid=0cef91332b33d1df5c992d0fdd07be601e224e4f460b073023321d9c677a0b5e&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjBjZWY5MTMzMmIzM2QxZGY1Yzk5MmQwZmRkMDdiZTYwMWUyMjRlNGY0NjBiMDczMDIzMzIxZDljNjc3YTBiNWUiLCJob3N0bmFtZSI6ImJlZXRsZWp1aWNlLmh3bW5ibi5tZSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzkzNDEyMzAzLCJuYmYiOjE3OTM0MTIwMDMsImlhdCI6MTc5MzQxMjAwMywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6ImRhYTc4OTg5OTE0MzBhM2RmNTliMzQ4OGE1YWFkMjA5MzVhYTJlZWYyOTg4ZjcyOWViZGQ3MTA4ZTAxYmNiMDgifQ.Up47WIJyLiK8dwDzo27BMUL-C2wv6avMU2S_PJ-2RI-tKuXkrcvcllF3MbTcfr48XEIZVQFhuMyqpjybx6XXfx6_4F0gvZycrR0U5eFVCTqPU3CmzS-WcbM70HT7-2CghqheuW-PYG1EkD0SbRWVVFsdwR-1-m4UIjpCKplPrQeOAFaBG2kjnBJRfJHxdxoXFDeEM4KkzY_xvBpMZhwg4vU78TXUAzbbmBm3KJ3v-9GyvUes3bOY5HmjOgDRJDmvcT53GVsUSigA43bW6DwW9S5xv7FnPoLMk2J0PC6ei8L7zVvF9U2L4AscMe1SeNzG1U91-GPwTrKOng-iStoJtA&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-08-04",
+   "cert_last": "2026-09-27"
+  },
+  "bind9-dns.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2026-01-26",
+   "cert_last": "2026-01-26"
+  },
+  "bind9-dns.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://bind9-dns.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-26",
+   "cert_last": "2026-09-27"
+  },
+  "camemory.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://camemory.hwmnbn.me/",
+   "title": "Camemory",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-27"
+  },
+  "caspiano1.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://caspiano1.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-15",
+   "cert_last": "2026-09-27"
+  },
+  "certs.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://certs.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-21",
+   "cert_last": "2026-09-26"
+  },
+  "cftwit.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://cftwit.hwmnbn.me/",
+   "title": "me - Connect with friends and the world around you",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-27"
+  },
+  "chat4.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-08-27",
+   "cert_last": "2026-10-14"
+  },
+  "chatai2.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://chatai2.hwmnbn.me/",
+   "title": "ChatAi2",
+   "proxied": true,
+   "cert_first": "2025-07-21",
+   "cert_last": "2026-09-07"
+  },
+  "cloudai.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://cloudai.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-25",
+   "cert_last": "2026-09-27"
+  },
+  "codebase.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://codebase.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-18",
+   "cert_last": "2026-09-27"
+  },
+  "copy.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://copy.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-21",
+   "cert_last": "2026-09-26"
+  },
+  "cpdns.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://cpdns.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-26",
+   "cert_last": "2026-09-27"
+  },
+  "cros.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://cros.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-09-15",
+   "cert_last": "2026-09-27"
+  },
+  "d4r2.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://d4r2.hwmnbn.me/",
+   "title": "data4r2 — R2 Storage",
+   "proxied": true,
+   "cert_first": "2025-10-03",
+   "cert_last": "2026-09-23"
+  },
+  "data4r2.hwmnbn.me": {
+   "status": "storage",
+   "detail": "R2 bucket, no public object at /",
+   "code": "404",
+   "final_url": "https://data4r2.hwmnbn.me/",
+   "title": "Not Found",
+   "proxied": true,
+   "cert_first": "2025-08-29",
+   "cert_last": "2026-10-16"
+  },
+  "deep.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://deep.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-11-06",
+   "cert_last": "2026-09-27"
+  },
+  "deeps.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-11-06",
+   "cert_last": "2025-11-06"
+  },
+  "dia.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://dia.hwmnbn.me/",
+   "title": "Deception Analyzer",
+   "proxied": true,
+   "cert_first": "2026-01-24",
+   "cert_last": "2026-09-18"
+  },
+  "dns.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://dns.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-26",
+   "cert_last": "2026-09-27"
+  },
+  "dnsa.site.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-04-24",
+   "cert_last": "2025-04-24"
+  },
+  "download.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://download.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-21",
+   "cert_last": "2026-09-26"
+  },
+  "dscloud.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://dscloud.hwmnbn.me/",
+   "title": "dscloud — Ollama Cloud chat",
+   "proxied": true,
+   "cert_first": "2025-11-25",
+   "cert_last": "2026-09-16"
+  },
+  "embed.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://embed.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-07-19",
+   "cert_last": "2026-09-06"
+  },
+  "embed.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "Redirects to itself (redirect loop)",
+   "code": "301",
+   "final_url": "https://embed.hwmnbn.me:443/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-07-20",
+   "cert_last": "2026-09-27"
+  },
+  "error.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://error.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-21",
+   "cert_last": "2026-09-26"
+  },
+  "game.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://game.hwmnbn.me/",
+   "title": ".shade",
+   "proxied": true,
+   "cert_first": "2026-02-09",
+   "cert_last": "2026-10-03"
+  },
+  "gotham.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://gotham.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-06",
+   "cert_last": "2025-06-06"
+  },
+  "hackaday.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://hackaday.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-19",
+   "cert_last": "2025-06-19"
+  },
+  "harry.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://harry.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-13",
+   "cert_last": "2026-09-27"
+  },
+  "health.ai.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://health.ai.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-12",
+   "cert_last": "2026-09-27"
+  },
+  "help.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://help.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-25",
+   "cert_last": "2026-09-28"
+  },
+  "hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-05",
+   "cert_last": "2026-09-26"
+  },
+  "hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://hwmnbn.me/",
+   "title": "me - Connect with friends and the world around you",
+   "proxied": true,
+   "cert_first": "2025-01-20",
+   "cert_last": "2026-10-18"
+  },
+  "imess.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Passphrase required (401)",
+   "code": "401",
+   "final_url": "https://imess.hwmnbn.me/",
+   "title": "Private",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null
+  },
+  "internal.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/internal.hwmnbn.me?kid=80b9d5f494ce44364a33ed170d7e6d645ca553066b40016ad9794724991101cf&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjgwYjlkNWY0OTRjZTQ0MzY0YTMzZWQxNzBkN2U2ZDY0NWNhNTUzMDY2YjQwMDE2YWQ5Nzk0NzI0OTkxMTAxY2YiLCJob3N0bmFtZSI6ImludGVybmFsLmh3bW5ibi5tZSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzkzNDEyMzA1LCJuYmYiOjE3OTM0MTIwMDUsImlhdCI6MTc5MzQxMjAwNSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjA4YTBkY2RjZTg2NmRhYmM5MjkxOTZlOWU5NzY0OWQ0YjhmNjg5ZjJjNDdkNGZlYjVlNzFjMzRlODQxZDMxZjgifQ.W1kaR1JVM-us5uyPhmrc0BXJEvzYImWPD5B4h6S5yqi3FaFhr0i3heL1a-eBQhaE2geSPuriQJaYQkHqJ22pGRqUdBDQK6C7Ixj_yAVHkql9ELOmwbdsFSIwUYNKhkxeFwq2oTyXjHWMQjIDAEfYtvcci6J7UXJvZDKEtYkuBjv_cr4yFAZ1wXH4dcMurn9sf0-uBwwle8mVtSlFo367Oq3RCj3AnJbP_ZRLFghJuzoFE_vdHyIYKWiuIQnUfRrp2HNi1F2EzpQcKueSKbzsDHzc6i-Ny9jSdeioDfrVYJpbaK5pZuA92aP5Aeq5QZgmkMCPsWyDdhCsn0GJs21WHg&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-10-17",
+   "cert_last": "2026-09-27"
+  },
+  "intrepoly.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://intrepoly.hwmnbn.me/",
+   "title": "whoBmonopoly - Cloudflare Workers Edition",
+   "proxied": true,
+   "cert_first": "2025-12-02",
+   "cert_last": "2026-09-23"
+  },
+  "iseeu.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://iseeu.hwmnbn.me/",
+   "title": "Phone Lookup",
+   "proxied": true,
+   "cert_first": "2026-06-16",
+   "cert_last": "2026-10-12"
+  },
+  "justin.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Passphrase required (401)",
+   "code": "401",
+   "final_url": "https://justin.hwmnbn.me/",
+   "title": "Private",
+   "proxied": true,
+   "cert_first": "2026-10-18",
+   "cert_last": "2026-10-18"
+  },
+  "library.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://library.hwmnbn.me/",
+   "title": "Library · Library",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-11"
+  },
+  "live.vidis.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "Redirects to itself (redirect loop)",
+   "code": "301",
+   "final_url": "https://live.vidis.hwmnbn.me:443/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-09-25",
+   "cert_last": "2026-09-27"
+  },
+  "love.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-04-03",
+   "cert_last": "2025-04-03"
+  },
+  "lyricview.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://lyricview.hwmnbn.me/",
+   "title": "LyricView - Audio Lyrics Transcription",
+   "proxied": true,
+   "cert_first": "2026-01-06",
+   "cert_last": "2026-08-30"
+  },
+  "mac.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://mac.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-09-15",
+   "cert_last": "2026-09-27"
+  },
+  "mama.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://mama.hwmnbn.me/",
+   "title": "mama · Ollama console",
+   "proxied": true,
+   "cert_first": "2026-06-18",
+   "cert_last": "2026-10-15"
+  },
+  "marlo.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://marlo.hwmnbn.me/",
+   "title": "Marlo",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-11"
+  },
+  "mars.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-09-05",
+   "cert_last": "2026-08-25"
+  },
+  "marscb.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://marscb.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-28",
+   "cert_last": "2026-09-27"
+  },
+  "marswc.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://marswc.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-24",
+   "cert_last": "2026-09-27"
+  },
+  "marswcssh.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/marswcssh.hwmnbn.me?kid=8a237f5d6cb82b71e51e32d818f79924b9ad1edf0a032358f57b482e4a14ccf3&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjhhMjM3ZjVkNmNiODJiNzFlNTFlMzJkODE4Zjc5OTI0YjlhZDFlZGYwYTAzMjM1OGY1N2I0ODJlNGExNGNjZjMiLCJob3N0bmFtZSI6Im1hcnN3Y3NzaC5od21uYm4ubWUiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5MzQxMjMwNiwibmJmIjoxNzkzNDEyMDA2LCJpYXQiOjE3OTM0MTIwMDYsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI0YThjODMzMTNlNTIxOTQ3OWY3NWQxZjZkZTg3YjE0NmZkMzRjZjQwNzUyZjk0MmNkYWNiZGRmZDZiNzkxMjZjIn0.yeq53QmCAAgYVnrCoGaQJL-H8hPeHhrRJTzaduJRJtLCqnC6HOu9fHYj2t4ioOsuDsNwYfD9wa_0lZyFGOzSUQBIO5xL2i-fC11kWQkCnojj4Su7WfyNq57J3YiV4pbmvs7FdDJ5rxjpEAKTtSmnFhLFEKR5gq_P9HrV5ofPAgiCzcCuAu9BpYs_YdPMgvJ-x8-EmWpmFLil1HQYniYFtd5RkiM18TwGt4hYewVPI6jNBz_h78ehcvndCuoCHFyvL9Gs4jIFTvkyKKgKh-3n0xuW5NLZzI8wXrPuJj5Lq1RSFUtiyjfK_KwCZ-tfUQ3OA09GZRIqcbJu66MH6zMa-w&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-10-25",
+   "cert_last": "2026-09-27"
+  },
+  "mcp.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://mcp.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-27",
+   "cert_last": "2026-09-27"
+  },
+  "mevid.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://mevid.hwmnbn.me/",
+   "title": "Home — Mevid",
+   "proxied": true,
+   "cert_first": "2026-01-30",
+   "cert_last": "2026-09-23"
+  },
+  "monopoly.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-09-23",
+   "cert_last": "2026-07-15"
+  },
+  "mother.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://mother.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-25",
+   "cert_last": "2026-09-27"
+  },
+  "nb.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-04-11",
+   "cert_last": "2025-05-10"
+  },
+  "netapi.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://netapi.hwmnbn.me/",
+   "title": "netmcp",
+   "proxied": true,
+   "cert_first": "2026-05-31",
+   "cert_last": "2026-09-26"
+  },
+  "netmcp.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://netmcp.hwmnbn.me/",
+   "title": "netmcp — Security & OSINT MCP server",
+   "proxied": true,
+   "cert_first": "2025-11-24",
+   "cert_last": "2026-09-15"
+  },
+  "new.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Gateway misconfigured (error 1000)",
+   "code": "200",
+   "final_url": "https://developers.cloudflare.com/web3/how-to/use-ethereum-gateway/",
+   "title": "Use Ethereum gateway · Cloudflare Web3 docs",
+   "proxied": true,
+   "cert_first": "2025-12-07",
+   "cert_last": "2026-09-27"
+  },
+  "nightbridge.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-05-05",
+   "cert_last": "2025-05-11"
+  },
+  "nogoogle.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://nogoogle.hwmnbn.me/",
+   "title": "nogoogle · programmable search + AI",
+   "proxied": true,
+   "cert_first": "2025-10-05",
+   "cert_last": "2026-08-23"
+  },
+  "o1caspian.ai.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://o1caspian.ai.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-18",
+   "cert_last": "2026-09-27"
+  },
+  "o1caspian.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://o1caspian.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-07",
+   "cert_last": "2026-09-27"
+  },
+  "odel.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/odel.hwmnbn.me?kid=0cef91332b33d1df5c992d0fdd07be601e224e4f460b073023321d9c677a0b5e&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjBjZWY5MTMzMmIzM2QxZGY1Yzk5MmQwZmRkMDdiZTYwMWUyMjRlNGY0NjBiMDczMDIzMzIxZDljNjc3YTBiNWUiLCJob3N0bmFtZSI6Im9kZWwuaHdtbmJuLm1lIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTM0MTIzMDcsIm5iZiI6MTc5MzQxMjAwNywiaWF0IjoxNzkzNDEyMDA3LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiYTZmMDdjNDhmZGY0ZDcwMzg3MTYxNGI3MDVjN2U5MDhjYjJhMjIxYTRlODVlNGM2NzIwNzYxNGY5OTZjNmRjNCJ9.G7ZvXWuUv2006-SK6RObKwqywa7dcVjSfEHssmdBnjkYq86rwGXBftiJvP90bgsTZf79Un3LefQR_Px-TU3HcXXGx-mI09XfNRWdxO3RDo9gOt8-dmoh_9j0irzV3vD5I7c8PBjmAqHeMe-S47UNrqbT8X0VUZNXprhV0wOFGdFZq6YgDeWzTMwB28zyaxN6o-uvdnBfR5biLXx6RErDz3qK6_7zUi6yRwnlJT67zqcbbP2ve7M2Aw6cM_P1G3yAFfIRk_ES2feo1-oR1q01mBjnEK7cdHHKUj_t0xmO6CGD7Yx-DH9XeNyER92oDU9BWaE0YJDOLBSbzmh0eKIwJg&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-08-04",
+   "cert_last": "2026-09-28"
+  },
+  "olla.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://olla.hwmnbn.me/",
+   "title": "Ollama Realtime Chat - Multi-Model with Video",
+   "proxied": true,
+   "cert_first": "2025-12-01",
+   "cert_last": "2026-09-22"
+  },
+  "ollama.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://ollama.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-21",
+   "cert_last": "2026-09-27"
+  },
+  "ollamahost.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://ollamahost.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-14",
+   "cert_last": "2026-09-27"
+  },
+  "olmama.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://olmama.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-06-18",
+   "cert_last": "2026-10-15"
+  },
+  "olmtest5.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2026-06-19",
+   "cert_last": "2026-06-19"
+  },
+  "oss120.ai.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/oss120.ai.hwmnbn.me?kid=c5393bd1ca880fc95405477c1f6c9310af527413f6a7d68b19603e292fbe3d30&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImM1MzkzYmQxY2E4ODBmYzk1NDA1NDc3YzFmNmM5MzEwYWY1Mjc0MTNmNmE3ZDY4YjE5NjAzZTI5MmZiZTNkMzAiLCJob3N0bmFtZSI6Im9zczEyMC5haS5od21uYm4ubWUiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5MzQxMjMwOCwibmJmIjoxNzkzNDEyMDA4LCJpYXQiOjE3OTM0MTIwMDgsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiIxOWFkOGNkZDA5ODJlNTlkYTMyNmRjNWYzNTkxZTE4ODg1NTY1MzY2MzYwZjYwYzY2NTM4OTMxNWJmODNhNDcxIn0.MHnZBqTTJAP8pACWOi5Lbi5beenzcmJFqSlWb3uRMFzS5eQ50N8K-x_ul9viVXDK2cV_y-cNOjhFv0NjfnydAlSJVHmsCy_aoJxehDOi5nF1IAYY_L54ZYbXyFxpvgoZzo1FmWltJKjuGduOeWfCW9vWREORxjRKIfzIAEu-qXr2aaZoYlgaCNcfc5n5UFOuq2vi6hMxX3fLxKt2O5w75eQlZwjcCz6CrA407TqIFxWS8EbFmRPHoQ2eZd84KaNC6zDClN3cPJUfi_Nleqj_EDLGTftAqSD9EZS0tBBtJ_OAQwM5Z5RcNcdReieKfKWr0KkIw7bovYA2NQCANSbLBQ&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-10-18",
+   "cert_last": "2026-09-28"
+  },
+  "portpwmcp.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cross-account CNAME blocked (error 1014)",
+   "code": "403",
+   "final_url": "https://portpwmcp.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-30",
+   "cert_last": "2026-08-22"
+  },
+  "postgres.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://postgres.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-27",
+   "cert_last": "2026-09-27"
+  },
+  "pwmcp.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://pwmcp.hwmnbn.me/",
+   "title": "Playwright MCP Console",
+   "proxied": true,
+   "cert_first": "2025-10-09",
+   "cert_last": "2026-09-28"
+  },
+  "rotate.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://rotate.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-06",
+   "cert_last": "2026-09-26"
+  },
+  "s3.hwmnbn.me": {
+   "status": "storage",
+   "detail": "R2 bucket, no public object at /",
+   "code": "404",
+   "final_url": "https://s3.hwmnbn.me/",
+   "title": "Not Found",
+   "proxied": true,
+   "cert_first": "2025-06-15",
+   "cert_last": "2026-10-01"
+  },
+  "sc.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://8hues.com/",
+   "title": "Gay Map of Who's Nearby — 8hues, the Better Option 4 Gay Men",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null
+  },
+  "scam.hwmnbn.me": {
+   "status": "gated",
+   "detail": "Cloudflare Access sign-in",
+   "code": "200",
+   "final_url": "https://trubone.cloudflareaccess.com/cdn-cgi/access/login/scam.hwmnbn.me?kid=c5393bd1ca880fc95405477c1f6c9310af527413f6a7d68b19603e292fbe3d30&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjcyMzkzMDQ3ZDJmM2FkYmUxM2Q0ZjdjNjc2YTU3ODM2NmY4NTliMjhhMGRmM2U1YTlkMTlhMmVjNWVmMWZmYjgifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImM1MzkzYmQxY2E4ODBmYzk1NDA1NDc3YzFmNmM5MzEwYWY1Mjc0MTNmNmE3ZDY4YjE5NjAzZTI5MmZiZTNkMzAiLCJob3N0bmFtZSI6InNjYW0uaHdtbmJuLm1lIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTM0MTIzMDgsIm5iZiI6MTc5MzQxMjAwOCwiaWF0IjoxNzkzNDEyMDA4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiYTUzMWJjNzM3ZmJlZWIzYTEwMGY0YmRmZmYxNmUwMDgxZjIzMzIwMThmMWNlYWE0ZGJiM2UzMWQ4MWRkMTkzYiJ9.VxkEFm-U2_gHbARp20_TLQHZlvTwAyFPqqOQJYHwVSFZs6-mqEvb_tLGOjx-f7N7xxaGCDkXa6iK7FcvaPsloKmoWisT8utF5e83t04uHNP9U1A_1TxpYpQ68G0l836q_4w_vDmXyGDYNav0srWkOjUZbWwLhTD-ePDIciaTIcuwTro70tF4_bPpu8f2DdnBfa9Z0y_555WMuCX76KvOhmlGn9MxZpSB2wY0oD3bfyudx4eW-pLJo48y5DAt-zDvdzW0d9cd7jx9RUc7g6_VAi1Lwje2_0EyXlcoWggEAB55zzztlt2J0afTvs9_ZU0kfrb9vOLhGuEdxfKKhqZV4A&redirect_url=%2F",
+   "title": "Sign in ・ Cloudflare Access",
+   "proxied": true,
+   "cert_first": "2025-10-05",
+   "cert_last": "2026-09-27"
+  },
+  "search.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://search.hwmnbn.me/",
+   "title": "Home - SEARCH.HWMNBN.ME",
+   "proxied": true,
+   "cert_first": "2025-11-30",
+   "cert_last": "2026-09-21"
+  },
+  "search2.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": null,
+   "cert_last": null
+  },
+  "secs.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://secs.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-10-24",
+   "cert_last": "2026-09-27"
+  },
+  "seepdeek410.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-08-04",
+   "cert_last": "2025-08-04"
+  },
+  "shade-image.hwmnbn.me": {
+   "status": "storage",
+   "detail": "R2 bucket, no public object at /",
+   "code": "404",
+   "final_url": "https://shade-image.hwmnbn.me/",
+   "title": "Not Found",
+   "proxied": true,
+   "cert_first": "2025-12-23",
+   "cert_last": "2026-08-17"
+  },
+  "shade.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://shade.hwmnbn.me/",
+   "title": "me - Connect with friends and the world around you",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-27"
+  },
+  "site.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-05-05",
+   "cert_last": "2025-06-06"
+  },
+  "sitenb.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-05-11",
+   "cert_last": "2025-05-11"
+  },
+  "sites.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://sites.hwmnbn.me/",
+   "title": "hwmnbn.me sites",
+   "proxied": true,
+   "cert_first": null,
+   "cert_last": null,
+   "checked": "2026-11-27"
+  },
+  "snape.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-08-12",
+   "cert_last": "2025-08-12"
+  },
+  "snapeai.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-08-12",
+   "cert_last": "2025-08-12"
+  },
+  "snapeloc.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-08-12",
+   "cert_last": "2025-08-12"
+  },
+  "snapev1.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://snapev1.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-08-13",
+   "cert_last": "2026-09-27"
+  },
+  "sniff.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://8hues.com/",
+   "title": "Gay Map of Who's Nearby — 8hues, the Better Option 4 Gay Men",
+   "proxied": true,
+   "cert_first": "2026-06-15",
+   "cert_last": "2026-10-11"
+  },
+  "something.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": null,
+   "cert_last": null
+  },
+  "srv.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://srv.hwmnbn.me/",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2026-02-03",
+   "cert_last": "2026-02-03"
+  },
+  "ssh.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-10-24",
+   "cert_last": "2025-10-24"
+  },
+  "ssh.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://ssh.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-27",
+   "cert_last": "2026-09-27"
+  },
+  "tcp.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://tcp.hwmnbn.me/",
+   "title": "tcpdump visualizer",
+   "proxied": true,
+   "cert_first": "2026-08-29",
+   "cert_last": "2026-08-29"
+  },
+  "track.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://track.hwmnbn.me/",
+   "title": "Redirecting...",
+   "proxied": true,
+   "cert_first": "2026-01-29",
+   "cert_last": "2026-09-22"
+  },
+  "tunnb.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://tunnb.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-05-27",
+   "cert_last": "2026-09-27"
+  },
+  "twitter.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://twitter.hwmnbn.me/",
+   "title": "Twitter Bot Dashboard",
+   "proxied": true,
+   "cert_first": "2026-01-09",
+   "cert_last": "2026-09-02"
+  },
+  "uss.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://uss.hwmnbn.me/",
+   "title": "USS - URL Shortener Service",
+   "proxied": true,
+   "cert_first": "2026-02-11",
+   "cert_last": "2026-10-05"
+  },
+  "vac.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://vac.hwmnbn.me/api/docs",
+   "title": "Voice AI Chat API - Documentation",
+   "proxied": true,
+   "cert_first": "2026-01-26",
+   "cert_last": "2026-09-19"
+  },
+  "vauxhall.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Origin DNS error (error 1016)",
+   "code": "530",
+   "final_url": "https://vauxhall.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-11-28",
+   "cert_last": "2026-09-27"
+  },
+  "vauxroute.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://vauxroute.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-11-20",
+   "cert_last": "2026-09-27"
+  },
+  "vidis.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://vidis.hwmnbn.me/",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-09-25",
+   "cert_last": "2026-09-15"
+  },
+  "vnc.srv.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Cloudflare Tunnel offline (error 1033)",
+   "code": "530",
+   "final_url": "https://vnc.srv.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2026-01-27",
+   "cert_last": "2026-09-26"
+  },
+  "voice.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://voice.hwmnbn.me/",
+   "title": "Deception Analyzer",
+   "proxied": true,
+   "cert_first": "2026-01-24",
+   "cert_last": "2026-09-19"
+  },
+  "vpn.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-04-05",
+   "cert_last": "2025-04-05"
+  },
+  "warden.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://warden.hwmnbn.me/login",
+   "title": "warden — sign in",
+   "proxied": true,
+   "cert_first": "2026-08-27",
+   "cert_last": "2026-08-27"
+  },
+  "wayne-manor.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://wayne-manor.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-09",
+   "cert_last": "2026-09-26"
+  },
+  "wayne-towers.hq.hwmnbn.me": {
+   "status": "unreachable",
+   "detail": "No HTTPS response",
+   "code": "000",
+   "final_url": "https://wayne-towers.hq.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-06-06",
+   "cert_last": "2026-09-26"
+  },
+  "whobcam.hwmnbn.me": {
+   "status": "offline",
+   "detail": "Origin DNS error (error 1016)",
+   "code": "530",
+   "final_url": "https://whobcam.hwmnbn.me/",
+   "title": "",
+   "proxied": true,
+   "cert_first": "2025-11-20",
+   "cert_last": "2026-09-27"
+  },
+  "www.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": "2025-04-05",
+   "cert_last": "2026-09-27"
+  },
+  "www.sniff.hwmnbn.me": {
+   "status": "retired",
+   "detail": "No DNS record",
+   "code": "-",
+   "final_url": "",
+   "title": "",
+   "proxied": false,
+   "cert_first": null,
+   "cert_last": null
+  },
+  "xhist.hwmnbn.me": {
+   "status": "live",
+   "detail": "HTTP 200",
+   "code": "200",
+   "final_url": "https://xhist.hwmnbn.me/",
+   "title": "xhist — X handle history",
+   "proxied": true,
+   "cert_first": "2026-10-12",
+   "cert_last": "2026-10-12"
+  }
+ }
+}
