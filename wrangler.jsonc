@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sites-hwmnbn-me",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-15",
+  "observability": { "enabled": true }
+
+  // Uncomment when you're ready to serve sites.hwmnbn.me from this Worker.
+  // Wrangler creates the DNS record for a custom domain on deploy.
+  // ,"routes": [
+  //   { "pattern": "sites.hwmnbn.me", "custom_domain": true }
+  // ]
+}
