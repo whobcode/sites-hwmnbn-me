@@ -55,13 +55,13 @@ SITES = {
         summary="Home of the **.shade** RPG and the `shade-me` Worker that used to serve the apex. The front door at "
                 "hwmnbn.me redirects players here: **Enter .shade** and the game's own sign-in both pass through "
                 "a one-time handoff at `/api/auth/handoff`, which sets the shade session and drops them into the game.",
-        features=["The game lives under `/shade`: \"Everyone has a shadow, this is where yours live.\"",
+        features=["The root redirects to `/shade`: \"Everyone has a shadow, this is where yours live.\"",
                   "Characters and instant PvP battles",
                   "Handoff tokens last 60 seconds; a failed one lands on `/login?error=handoff`",
-                  "The root still shows the older \"me\" social landing page from before the move",
-                  "Attached as a Worker custom domain in the Cloudflare dashboard, not in `wrangler.toml`"],
-        worker="shade-me", project="me.shade", related=["hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
-        note="`~/code/fullstack` is a copy of the same app with the same Worker name."),
+                  "`/login` and `/register` send people to the apex's sign-in, which returns them to the game",
+                  "Workers Builds deploys it from GitHub `whobcode/fullstack` on every push to `main`"],
+        worker="shade-me", project="fullstack", related=["hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
+        note="`~/code/me.shade` is an older clone of the same repo."),
     "cftwit.hwmnbn.me": dict(
         name="me (cftwit)", group="Social & games",
         tagline="The me app's original hostname; same app as the apex.",
