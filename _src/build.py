@@ -59,6 +59,8 @@ SITES = {
                   "Characters and instant PvP battles",
                   "Handoff tokens last 60 seconds; a failed one lands on `/login?error=handoff`",
                   "`/login` and `/register` send people to the apex's sign-in, which returns them to the game",
+                  "The old social pages (`/feed`, `/friends`, `/groups`, `/messages`, `/profile/me`, `/u/:id`) "
+                  "redirect to the matching page on hwmnbn.me; `/settings` stays for password and account deletion",
                   "Workers Builds deploys it from GitHub `whobcode/fullstack` on every push to `main`"],
         worker="shade-me", project="fullstack", related=["hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
         note="`~/code/me.shade` is an older clone of the same repo."),
