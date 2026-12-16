@@ -46,7 +46,9 @@ SITES = {
         features=["Posts with images, links, @mentions and #hashtags; replies, likes, follows",
                   "\"For you\" and \"Following\" feeds, trending hashtags and news",
                   "**Enter .shade** mints a one-time handoff and redirects to shade.hwmnbn.me",
-                  "Signing in from the game's Log in returns you to the game"],
+                  "Signing in from the game's Log in returns you to the game",
+                  "**Settings** changes your password or deletes your account, and deleting it removes the .shade "
+                  "account too"],
         worker="cftwit", project="cf-twitter", related=["shade.hwmnbn.me", "cftwit.hwmnbn.me", "game.hwmnbn.me"],
         note="Until November 29 the apex served the `shade-me` Worker, which now lives at shade.hwmnbn.me."),
     "shade.hwmnbn.me": dict(
@@ -60,7 +62,7 @@ SITES = {
                   "Handoff tokens last 60 seconds; a failed one lands on `/login?error=handoff`",
                   "`/login` and `/register` send people to the apex's sign-in, which returns them to the game",
                   "The old social pages (`/feed`, `/friends`, `/groups`, `/messages`, `/profile/me`, `/u/:id`) "
-                  "redirect to the matching page on hwmnbn.me; `/settings` stays for password and account deletion",
+                  "redirect to the matching page on hwmnbn.me, and `/settings` goes to hwmnbn.me/settings",
                   "Workers Builds deploys it from GitHub `whobcode/fullstack` on every push to `main`"],
         worker="shade-me", project="fullstack", related=["hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
         note="`~/code/me.shade` is an older clone of the same repo."),
