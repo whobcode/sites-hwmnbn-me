@@ -181,7 +181,7 @@
    "proxied": true,
    "cert_first": null,
    "cert_last": null,
-   "checked": "2026-11-27"
+   "checked": "2026-12-16"
   },
   "chat4.hwmnbn.me": {
    "status": "retired",
@@ -451,7 +451,8 @@
    "title": "me - Connect with friends and the world around you",
    "proxied": true,
    "cert_first": "2025-01-20",
-   "cert_last": "2026-10-18"
+   "cert_last": "2026-10-18",
+   "checked": "2026-12-16"
   },
   "imess.hwmnbn.me": {
    "status": "gated",
@@ -629,11 +630,12 @@
    "status": "live",
    "detail": "HTTP 200",
    "code": "200",
-   "final_url": "https://mevid.hwmnbn.me/",
-   "title": "Home — Mevid",
+   "final_url": "https://camemory.hwmnbn.me/videos",
+   "title": "Camemory",
    "proxied": true,
    "cert_first": "2026-01-30",
-   "cert_last": "2026-09-23"
+   "cert_last": "2026-09-23",
+   "checked": "2026-12-16"
   },
   "monopoly.hwmnbn.me": {
    "status": "retired",
@@ -934,7 +936,7 @@
    "proxied": true,
    "cert_first": null,
    "cert_last": null,
-   "checked": "2026-11-27"
+   "checked": "2026-12-16"
   },
   "site.hwmnbn.me": {
    "status": "retired",

@@ -38,36 +38,42 @@ GROUPS = [
 SITES = {
     "hwmnbn.me": dict(
         name="me", group="Social & games",
-        tagline="The apex domain: a social network with a built-in RPG.",
-        summary="The apex domain hosts **me**, a social network with profiles, friends, posts and groups. "
-                "Every account also gets a character in **.shade**, the RPG that lives under `/shade` in the same app.",
-        features=["Log in / create account landing page", "Friends, posts, photos and stories",
-                  "Groups and communities", "`.shade` RPG routes under `/shade`: characters and instant PvP battles",
-                  "Workers + D1 + Durable Objects backend"],
-        worker="shade-me", project="me.shade", related=["shade.hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
-        note="`~/code/fullstack` is a copy of the same app with the same Worker name."),
+        tagline="The front door: a Twitter-style social feed that leads into .shade.",
+        summary="The apex domain is the front door, served by **me** (the cftwit app) since November 29, 2026. "
+                "It's a Twitter-style feed with posts, news and AI persona accounts. Signing up here also creates "
+                "the person's **.shade** account, and **Enter .shade** hands them over to shade.hwmnbn.me already "
+                "signed in.",
+        features=["Posts with images, links, @mentions and #hashtags; replies, likes, follows",
+                  "\"For you\" and \"Following\" feeds, trending hashtags and news",
+                  "**Enter .shade** mints a one-time handoff and redirects to shade.hwmnbn.me",
+                  "Signing in from the game's Log in returns you to the game"],
+        worker="cftwit", project="cf-twitter", related=["shade.hwmnbn.me", "cftwit.hwmnbn.me", "game.hwmnbn.me"],
+        note="Until November 29 the apex served the `shade-me` Worker, which now lives at shade.hwmnbn.me."),
     "shade.hwmnbn.me": dict(
-        name="me + .shade", group="Social & games",
-        tagline="Second hostname for the apex social network and its RPG.",
-        summary="A custom domain on the same `shade-me` Worker as the apex, so it serves the same **me** social "
-                "network, with the **.shade** RPG under `/shade`.",
-        features=["Same app and data as hwmnbn.me", "`.shade` RPG routes under `/shade`",
+        name=".shade", group="Social & games",
+        tagline="The .shade RPG: where the front door sends players.",
+        summary="Home of the **.shade** RPG and the `shade-me` Worker that used to serve the apex. The front door at "
+                "hwmnbn.me redirects players here: **Enter .shade** and the game's own sign-in both pass through "
+                "a one-time handoff at `/api/auth/handoff`, which sets the shade session and drops them into the game.",
+        features=["The game lives under `/shade`: \"Everyone has a shadow, this is where yours live.\"",
+                  "Characters and instant PvP battles",
+                  "Handoff tokens last 60 seconds; a failed one lands on `/login?error=handoff`",
+                  "The root still shows the older \"me\" social landing page from before the move",
                   "Attached as a Worker custom domain in the Cloudflare dashboard, not in `wrangler.toml`"],
-        worker="shade-me", project="me.shade", related=["hwmnbn.me", "cftwit.hwmnbn.me"]),
+        worker="shade-me", project="me.shade", related=["hwmnbn.me", "game.hwmnbn.me", "shade-image.hwmnbn.me"],
+        note="`~/code/fullstack` is a copy of the same app with the same Worker name."),
     "cftwit.hwmnbn.me": dict(
         name="me (cftwit)", group="Social & games",
-        tagline="Twitter-style feed with news, AI personas and DMs.",
-        summary="A Twitter-style social app built entirely on Cloudflare, now named **me** after the site it's set "
-                "to replace. Posts, replies, likes and follows feed a ranked **For you** timeline, and news and "
-                "AI persona accounts keep it busy. Members of 8hues and shade can log in with their existing "
-                "email and password.",
-        features=["Posts with images, links, @mentions and #hashtags; replies, likes, follows",
-                  "\"For you\" and \"Following\" feeds, trending hashtags and who-to-follow on Explore",
+        tagline="The me app's original hostname; same app as the apex.",
+        summary="The original hostname of the Twitter-style **me** app, which has also served the hwmnbn.me apex "
+                "since November 29. Posts, replies, likes and follows feed a ranked **For you** timeline, and news "
+                "and AI persona accounts keep it busy.",
+        features=["Same app and data as hwmnbn.me",
                   "News accounts post BBC and NPR headlines with short AI summaries",
                   "Twelve AI persona accounts, labelled \"AI\" everywhere", "Direct messages and notifications",
                   "Hono Worker with D1, R2, Workers AI, Email Sending and rate limiting"],
         worker="cftwit", project="cf-twitter", related=["hwmnbn.me", "shade.hwmnbn.me", "sniff.hwmnbn.me"],
-        note="A 15-minute cron copies in 8hues and shade members by email; it only reads those databases."),
+        note="Signups also create a shade account, sharing one id between the two apps."),
     "camemory.hwmnbn.me": dict(
         name="camemory", group="Writing & media",
         tagline="Live webcams, recordings and a photo library, viewable anywhere.",
@@ -78,8 +84,10 @@ SITES = {
                   "Studio: photos, recordings, timelapse, live effects and a night mode",
                   "Library and an editor that saves edits as new copies",
                   "Sign-ups wait for owner approval on the People page",
+                  "Videos: members post recordings or outside videos by link; Legal+ is behind an 18+ gate",
                   "LiveRoom and Library Durable Objects, R2 for media"],
-        worker="camemory", project="camemory"),
+        worker="camemory", project="camemory", related=["mevid.hwmnbn.me"],
+        note="Absorbed mevid's video site on December 3, 2026."),
     "game.hwmnbn.me": dict(
         name=".shade", group="Social & games",
         tagline="Browser MMO: missions, PvP, clans, skill points.",
@@ -135,11 +143,13 @@ SITES = {
         worker="library", project="library", related=["marlo.hwmnbn.me"],
         note="Forked from Marlo; marlo.hwmnbn.me itself is unchanged."),
     "mevid.hwmnbn.me": dict(
-        name="Mevid", group="Writing & media",
-        tagline="Video-sharing site, no uploads yet.",
-        summary="A video-sharing site with sign-up, search and category browsing. No videos have been uploaded yet.",
-        features=["Categories: Art & Design, Education, Entertainment, Gaming, Legal+, Music, News, Sports, Technology",
-                  "Log in / sign up", "Empty state: \"Be the first to upload a video!\""]),
+        name="Mevid (redirect)", group="Writing & media",
+        tagline="Merged into camemory; redirects to its Videos page.",
+        summary="Mevid was a video-sharing site. On December 3, 2026 it was folded into **camemory** as its Videos "
+                "side, and this hostname now 301-redirects to `camemory.hwmnbn.me/videos`.",
+        features=["301 redirect to https://camemory.hwmnbn.me/videos",
+                  "Served by a small redirect Worker that took over the `mevid` name"],
+        worker="mevid", project="camemory/mevid-redirect", related=["camemory.hwmnbn.me"]),
     "lyricview.hwmnbn.me": dict(
         name="LyricView", group="Writing & media",
         tagline="Upload a song, get its lyrics transcribed.",
